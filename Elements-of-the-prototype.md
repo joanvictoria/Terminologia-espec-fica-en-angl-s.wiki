@@ -1,1 +1,1 @@
-s
+[https://github.com/joanvictoria/Terminologia-espec-fica-en-angl-s/blob/master/ELEMENTS%20OF%20THE%20PROTOTYPE.pdf](https://github.com/joanvictoria/Terminologia-espec-fica-en-angl-s/blob/master/ELEMENTS%20OF%20THE%20PROTOTYPE.pdf)
