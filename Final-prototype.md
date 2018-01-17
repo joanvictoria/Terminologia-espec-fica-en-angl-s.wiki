@@ -1,1 +1,1 @@
-![](https://github.com/joanvictoria/Terminologia-espec-fica-en-angl-s/blob/master/2017-12-29-PHOTO-00000393.jpg)![](https://github.com/joanvictoria/Terminologia-espec-fica-en-angl-s/blob/master/2017-12-29-PHOTO-00000392.jpg)
+![](https://github.com/joanvictoria/Terminologia-espec-fica-en-angl-s/blob/master/2017-12-29-PHOTO-00000390.jpg)![](https://github.com/joanvictoria/Terminologia-espec-fica-en-angl-s/blob/master/2017-12-29-PHOTO-00000393.jpg)![](https://github.com/joanvictoria/Terminologia-espec-fica-en-angl-s/blob/master/2017-12-29-PHOTO-00000392.jpg)
