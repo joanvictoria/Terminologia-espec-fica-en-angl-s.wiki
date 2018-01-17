@@ -1,0 +1,1 @@
+![](https://github.com/joanvictoria/Terminologia-espec-fica-en-angl-s/blob/master/2017-12-29-PHOTO-00000392.jpg)
